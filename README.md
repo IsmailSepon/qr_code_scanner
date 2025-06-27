@@ -208,3 +208,4 @@ Requires at least iOS 8.
 * iOS: https://github.com/mikebuss/MTBBarcodeScanner
 * Special Thanks To: LeonDevLifeLog for his contributions towards improving this package.
 # qr_code_scanner
+# qr_code_scanner
